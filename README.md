@@ -14,7 +14,7 @@
   <a href="https://linkedin.com/in/sajan-kamboj-427793289"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"/></a>
   <a href="mailto:kambojsajan646@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://leetcode.com/u/Sajan__kamboj/"><img src="https://img.shields.io/badge/LeetCode-Knight%202041-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight, peak 2041"/></a>
-  <a href="https://codeforces.com/profile/kambojsajan646"><img src="https://img.shields.io/badge/Codeforces-Specialist%201456-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces Specialist, peak 1456"/></a>
+  <a href="https://codeforces.com/profile/kambojsajan646"><img src="https://img.shields.io/badge/Codeforces-Specialist%201456-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces Specialist, peak 1517"/></a>
   <a href="https://www.codechef.com/users/mysterious_98"><img src="https://img.shields.io/badge/CodeChef-1626-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef max rating 1626"/></a>
   <img src="https://komarev.com/ghpvc/?username=kamboj-sajan&style=flat-square&color=7621B0&label=views" alt="Profile views"/>
 </p>
